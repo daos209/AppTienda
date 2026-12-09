@@ -152,3 +152,10 @@ Este proyecto está licenciado bajo la Licencia MIT. Consulta el archivo [LICENS
     git push origin feature-nueva-funcionalidad
     ```
 5. Abre un Pull Request en GitHub.
+
+## Dependabot
+
+- **Configuración:** [`.github/dependabot.yml`](.github/dependabot.yml)
+- **Alerts / updates:** [Dependabot](https://github.com/daos209/AppTienda/security/dependabot)
+
+Las actualizaciones y correcciones de seguridad se revisan en PRs; **no hay merge automático**.
